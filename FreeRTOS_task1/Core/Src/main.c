@@ -57,7 +57,7 @@ typedef struct{
 
 /* USER CODE BEGIN PV */
 static GPIO_Init led1={.GPIO_Port=GPIOC,.GPIO_PIN=GPIO_PIN_13,.startstate=GPIO_PIN_RESET,.endstate=GPIO_PIN_SET,.delaytime=400,.led="led1"};
-static GPIO_Init led2={.GPIO_Port=GPIOB,.GPIO_PIN=GPIO_PIN_15,.startstate=GPIO_PIN_SET,.endstate=GPIO_PIN_RESET,.delaytime=300,.led="led2"};
+static GPIO_Init led2={.GPIO_Port=GPIOB,.GPIO_PIN=GPIO_PIN_15,.startstate=GPIO_PIN_SET,.endstate=GPIO_PIN_RESET,.delaytime=1000,.led="led2"};
 static QueueHandle_t xQueue1;
 /* USER CODE END PV */
 
