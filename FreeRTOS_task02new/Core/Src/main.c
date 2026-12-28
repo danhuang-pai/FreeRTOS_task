@@ -72,6 +72,7 @@ void SystemClock_Config(void);
 void vLEDTask(void *pvParameters);
 void print(char * message);
 void vtransmitkeeperstask(void *pvParametres);
+void vmotorUARTtask(void *pvParameters);
 /* USER CODE END PFP */
 
 /* Private user code ---------------------------------------------------------*/
@@ -126,7 +127,7 @@ void vmotorUARTtask(void *pvParameters){
             memcpy(&speed,command+4,4);
             memcpy(&position,command+8,4);
             memcpy(&current,command+12,4);
-            sprintf(message,"speed:%.2f,position:%.2f,current:%.2f\n",speed,position,current);
+            sprintf(message,"speed:%.1frpm,position:%.1f¡ã,current:%.1fA\n",speed,position,current);
             print(message);
         }            
     }
